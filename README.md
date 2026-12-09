@@ -10,3 +10,7 @@ Client proposals served at https://proposals.goldencedarcollective.ca
 
 Every page is sent with `X-Robots-Tag: noindex` and the template has a noindex meta tag, so proposals stay out of search.
 Remove a client's folder once the project is signed or declined.
+
+## Deploys
+Cloudflare Workers Builds is connected to this repo: every push to `main` runs `npx wrangler deploy` and updates the live site.
+All contact links use hello@goldencedarcollective.com.
